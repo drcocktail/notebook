@@ -1,6 +1,10 @@
-# Ollama's Own Notebook
+[![Geometry in the margins · Plate 06 of 30](https://raw.githubusercontent.com/drcocktail/drcocktail/main/plates/06.png)](https://github.com/drcocktail/drcocktail/blob/main/ATLAS.md)
 
-This project transforms any Ollama LLM into a geometric reasoning agent that uses visual thinking to solve complex geometry problems.
+# Ollama’s geometry notebook
+
+Give an Ollama model a sketchbook for constructing geometric figures and testing conjectures.
+
+[See a triangle construction](equilateral_triangle.png) or open [the notebook implementation](notebook.py).
 
 ## Core Concept: Geometric Reasoning as Etched Thought
 
